@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Tubi",
   "game.hop": "Salta",
   "game.blocks": "Blocchi",
+  "game.buttons": "Bottoni",
 };

@@ -16,4 +16,5 @@ export default {
   "game.pipes": "Pipes",
   "game.hop": "Hop",
   "game.blocks": "Blocks",
+  "game.buttons": "Buttons",
 };

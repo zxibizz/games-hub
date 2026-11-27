@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Rohre",
   "game.hop": "Hüpf",
   "game.blocks": "Blöcke",
+  "game.buttons": "Knöpfe",
 };

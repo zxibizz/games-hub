@@ -15,4 +15,5 @@ export default {
   "game.pipes": "파이프",
   "game.hop": "폴짝",
   "game.blocks": "블록",
+  "game.buttons": "단추",
 };

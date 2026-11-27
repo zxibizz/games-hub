@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Tuberías",
   "game.hop": "Salto",
   "game.blocks": "Bloques",
+  "game.buttons": "Botones",
 };

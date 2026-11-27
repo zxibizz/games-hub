@@ -15,4 +15,5 @@ export default {
   "game.pipes": "管道",
   "game.hop": "跳跳",
   "game.blocks": "方块",
+  "game.buttons": "纽扣",
 };

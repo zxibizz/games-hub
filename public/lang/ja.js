@@ -15,4 +15,5 @@ export default {
   "game.pipes": "パイプ",
   "game.hop": "ぴょん",
   "game.blocks": "ブロック",
+  "game.buttons": "ボタン",
 };

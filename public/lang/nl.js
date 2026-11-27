@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Buizen",
   "game.hop": "Hup",
   "game.blocks": "Blokken",
+  "game.buttons": "Knopen",
 };

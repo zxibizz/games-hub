@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Tuyaux",
   "game.hop": "Hop",
   "game.blocks": "Blocs",
+  "game.buttons": "Boutons",
 };

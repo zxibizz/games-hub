@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Rury",
   "game.hop": "Hop",
   "game.blocks": "Klocki",
+  "game.buttons": "Guziki",
 };

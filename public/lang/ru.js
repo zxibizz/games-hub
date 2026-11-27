@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Трубы",
   "game.hop": "Прыг",
   "game.blocks": "Блоки",
+  "game.buttons": "Пуговки",
 };

@@ -15,4 +15,5 @@ export default {
   "game.pipes": "Borular",
   "game.hop": "Hop",
   "game.blocks": "Bloklar",
+  "game.buttons": "Düğmeler",
 };
