@@ -73,7 +73,13 @@ function show() {
 const stateOf = (reg) => (reg.active ? (reg.waiting ? 'update' : 'ready') : reg.installing || reg.waiting ? 'loading' : 'fail');
 const followed = new WeakSet();
 function follow(id, reg) {
-  const look = () => { state.set(id, stateOf(reg)); show(); };
+  // A new version of a game that waits takes over here and now: in the hub no game is being played, so nothing is
+  // lost, and the player need not find the update button in every game ('skip' — the word the games' workers and the
+  // kit's wait for; a worker that does not know it stays waiting, as before).
+  const look = () => {
+    if (reg.waiting && reg.active) { try { reg.waiting.postMessage('skip'); } catch { /* */ } }
+    state.set(id, stateOf(reg)); show();
+  };
   if (!followed.has(reg)) {
     followed.add(reg);
     const watch = (w) => { if (w) w.addEventListener('statechange', look); };
@@ -102,6 +108,17 @@ async function keepGames() {
 const langs = langSheet();
 on('btnLang', () => langs.open());
 initUpdate({ button: $('btnUpdate'), idle: () => !anySheetOpen() });
+// The hub's own new version takes over by itself too (the page reloads, kit/update.js): there is nothing to lose
+// on a list of games.
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.ready.then((reg) => {
+    const apply = () => { if (reg.waiting && reg.active && !anySheetOpen()) { try { reg.waiting.postMessage('skip'); } catch { /* */ } } };
+    const watch = (w) => { if (w) w.addEventListener('statechange', apply); };
+    reg.addEventListener('updatefound', () => watch(reg.installing));
+    watch(reg.installing); apply();
+    setInterval(apply, 5000);   // (it waited for a sheet to close)
+  }).catch(() => {});
+}
 versionLabel($('home'), VERSION);
 document.title = t('app.name');
 show();
