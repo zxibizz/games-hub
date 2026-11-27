@@ -8,7 +8,7 @@
 // what is inside a game. The hub's own worker (sw.js) keeps only the hub.
 import './lang.js';   // first: it puts the words into the page
 import { VERSION } from './version.js';
-import { t } from './kit/i18n.js';
+import { t, pinned } from './kit/i18n.js';
 import { initShell } from './kit/shell.js';
 import { initUpdate, home as updateHome } from './kit/update.js';
 import { addIcons, icon } from './kit/icons.js';
@@ -89,5 +89,13 @@ versionLabel($('home'), VERSION);
 document.title = t('app.name');
 show();
 keepGames();
-// back from a game (the page may come from the back-forward cache): look again, and let the hub update itself
-addEventListener('pageshow', (e) => { if (e.persisted) { updateHome(); keepGames(); } });
+// The language is one for the hub and the games inside it (`hub.lang`: the games use the hub's key when inside it),
+// so it may have been changed in a game.
+const langNow = () => { try { return localStorage.getItem('hub.lang'); } catch { return pinned; } };
+// back from a game (the page may come from the back-forward cache): in the language picked there, look at the games
+// again, and let the hub update itself
+addEventListener('pageshow', (e) => {
+  if (!e.persisted) return;
+  if (langNow() !== pinned) { location.reload(); return; }
+  updateHome(); keepGames();
+});
