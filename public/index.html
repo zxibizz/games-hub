@@ -49,9 +49,9 @@
   #home h2 { margin: 6px 2px -4px; font-size: 15px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .6; }
   /* the other games: two in a row on a phone (an odd last one lies across the row), as many as fit on a tablet */
   .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .tile { position: relative; height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 16px 8px 14px;
+  .tile { position: relative; isolation: isolate; height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 16px 8px 14px;
     border-radius: 26px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .09); transition: transform .08s; }
-  .tile .glow { position: absolute; top: 18px; left: 50%; width: 100px; height: 100px; margin-left: -50px; border-radius: 30%; filter: blur(24px); opacity: .9; }
+  .tile .glow { position: absolute; top: 18px; left: 50%; width: 100px; height: 100px; margin-left: -50px; border-radius: 30%; filter: blur(24px); opacity: .9; z-index: -1; }
   .tile .pic { width: 96px; }
   .tile .name { font-size: 17px; text-align: center; line-height: 1.2; overflow-wrap: anywhere; }
   .games li:last-child:nth-child(odd) { grid-column: 1 / -1; }

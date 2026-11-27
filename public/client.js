@@ -106,6 +106,6 @@ const langNow = () => { try { return localStorage.getItem('hub.lang'); } catch {
 addEventListener('pageshow', (e) => {
   if (!e.persisted) return;
   if (langNow() !== pinned) { location.reload(); return; }
-  build();   // the game just played moves to the top
+  build(); show();   // the game just played moves to the top
   updateHome(); keepGames();
 });
