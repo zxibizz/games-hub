@@ -39,7 +39,15 @@ function build() {
   for (const a of $('home').querySelectorAll('a[data-id]')) tiles.set(a.dataset.id, a.querySelector('.st'));
 }
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-$('home').addEventListener('click', (e) => { const a = e.target.closest('a[data-id]'); if (a) save(LAST_KEY, a.dataset.id); });
+// `hub.here` (in the tab's own storage) says the hub is the page on the screen: a game's page that is shown by a
+// history step while it is set was reached by "forward" out of the hub and steps straight back (hubnav.js in the
+// games: back on a game's home screen is the hub, and nothing leads forward).
+const here = (v) => { try { sessionStorage.setItem('hub.here', v); } catch { /* */ } };
+here('1');
+$('home').addEventListener('click', (e) => {
+  const a = e.target.closest('a[data-id]');
+  if (a) { save(LAST_KEY, a.dataset.id); here('0'); }
+});
 build();
 
 // ---------- every game on the device ----------
@@ -104,6 +112,7 @@ const langNow = () => { try { return localStorage.getItem('hub.lang'); } catch {
 // back from a game (the page may come from the back-forward cache): in the language picked there, look at the games
 // again, and let the hub update itself
 addEventListener('pageshow', (e) => {
+  here('1');
   if (!e.persisted) return;
   if (langNow() !== pinned) { location.reload(); return; }
   build(); show();   // the game just played moves to the top
