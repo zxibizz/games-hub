@@ -12,4 +12,5 @@ export default {
   "game.fruit": "Fruit Defense",
   "game.pipes": "Buizen",
   "game.hop": "Hup",
+  "game.blocks": "Blokken",
 };

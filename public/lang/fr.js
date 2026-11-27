@@ -12,4 +12,5 @@ export default {
   "game.fruit": "Fruit Defense",
   "game.pipes": "Tuyaux",
   "game.hop": "Hop",
+  "game.blocks": "Blocs",
 };

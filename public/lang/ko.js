@@ -12,4 +12,5 @@ export default {
   "game.fruit": "Fruit Defense",
   "game.pipes": "파이프",
   "game.hop": "폴짝",
+  "game.blocks": "블록",
 };
