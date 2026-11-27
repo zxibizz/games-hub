@@ -6,6 +6,8 @@ export default {
   "hub.allOffline": "Tüm oyunlar internetsiz çalışır",
   "hub.someOffline": (a, b) => `Çevrimdışı hazır: ${a}/${b}. Kalanlar internet olunca inecek`,
   "hub.noOffline": "Bu tarayıcı oyunları çevrimdışı için saklayamıyor",
+  "hub.continue": "Devam et",
+  "hub.all": "Tüm oyunlar",
   "game.snake": "Snake",
   "game.roll": "Yuvarlan",
   "game.lavka": "Lavochka",

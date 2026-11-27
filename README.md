@@ -25,7 +25,8 @@ the device for playing offline. No ads. Installed on a phone, it is one icon for
 - `public/` — the hub's page, served as it is (no build step):
   - `games.js` — the games in the order of the tiles; `games/<id>.png` — their tile pictures (each game's
     `icon-512`, made 256 px); `game.<id>` in `lang/<code>.js` — their names, from each game's manifest;
-  - `client.js` — the tiles and keeping the games on the device; `lang.js` and `lang/<code>.js` — 13 languages;
+  - `client.js` — the home screen (the game played last is the big card on top, `hub.last`; the others are tiles)
+    and keeping the games on the device; `font/` — Nunito 800 (see `CREDITS.md`); `lang.js` and `lang/<code>.js` — 13 languages;
   - `version.js`, `sw.js` — the version and the offline cache (`tools/release.mjs` writes both);
   - `kit/` — the shell from [game-kit](https://github.com/zxibizz/game-kit). **Not edited here**: change it in
     game-kit and run `tools/kit-sync.mjs`.

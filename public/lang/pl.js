@@ -6,6 +6,8 @@ export default {
   "hub.allOffline": "Wszystkie gry działają bez internetu",
   "hub.someOffline": (a, b) => `Gotowe offline: ${a} z ${b}. Reszta pobierze się, gdy będzie internet`,
   "hub.noOffline": "Ta przeglądarka nie potrafi zachować gier do gry offline",
+  "hub.continue": "Graj dalej",
+  "hub.all": "Wszystkie gry",
   "game.snake": "Snake",
   "game.roll": "Kulka",
   "game.lavka": "Lavochka",

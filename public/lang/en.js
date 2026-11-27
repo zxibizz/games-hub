@@ -7,6 +7,8 @@ export default {
   "hub.allOffline": "Every game plays without the internet",
   "hub.someOffline": (a, b) => `Ready to play offline: ${a} of ${b}. The rest will download next time you are online`,
   "hub.noOffline": "This browser cannot keep the games for playing offline",
+  "hub.continue": "Continue",
+  "hub.all": "All games",
   "game.snake": "Snake",
   "game.roll": "Roll",
   "game.lavka": "Lavochka",

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<meta name="theme-color" content="#141a2b">
+<meta name="theme-color" content="#0f1424">
 <meta name="description" content="">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -17,20 +17,54 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="kit/ui.css">
 <style>
-  /* the hub's own screen; the shell's rules are in kit/ui.css. A list, not a game: it scrolls when the tiles don't fit */
-  :root { --bg: #141a2b; }
-  html, body { background: radial-gradient(120% 80% at 50% 0%, #22305a 0%, var(--bg) 60%) var(--bg) fixed; }
+  /* The hub's own screen; the shell's rules are in kit/ui.css. A list, not a game: it scrolls when the tiles don't fit.
+     The look: dark, two soft lights behind; the game played last is the big card on top, the others are tiles that
+     glow in their own colours (a blurred copy of the tile picture under it — nothing to draw for a new game). */
+  @font-face { font-family: Nunito; font-weight: 800; font-display: swap; src: url(font/nunito-cyrillic-800-normal.woff2) format('woff2'); unicode-range: U+0400-04FF; }
+  @font-face { font-family: Nunito; font-weight: 800; font-display: swap; src: url(font/nunito-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-024F, U+1E00-1EFF; }
+  @font-face { font-family: Nunito; font-weight: 800; font-display: swap; src: url(font/nunito-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF, U+2000-206F; }
+  :root { --bg: #0f1424; }
+  html, body { font-family: Nunito, ui-rounded, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 800;
+    background: radial-gradient(60% 34% at 0% 0%, rgba(59, 91, 219, .6), transparent 100%),
+      radial-gradient(55% 30% at 100% 52%, rgba(123, 47, 247, .32), transparent 100%), var(--bg); }
   #home { overflow-y: auto; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
-  #home h1 { margin: 2vh 0 0; font-size: calc(34px * var(--ui)); font-weight: 800; letter-spacing: -.01em; }
-  .games { list-style: none; margin: 4vh 0 0; padding: 0; width: min(100%, calc(560px * var(--ui)));
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(132px * var(--ui)), 1fr)); gap: calc(22px * var(--ui)) 14px; }
-  .games a { display: flex; flex-direction: column; align-items: center; gap: 10px; color: #fff; text-decoration: none;
-    -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-  .games a:active .pic { transform: scale(.94); }
-  .pic { position: relative; width: calc(104px * var(--ui)); aspect-ratio: 1; border-radius: 24%; transition: transform .08s;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+  #home h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.01em; }
+  #home a { color: #fff; text-decoration: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  .wrap { width: min(100%, 720px); display: flex; flex-direction: column; gap: 18px; margin-top: 14px; }
+  .pic { position: relative; flex: none; aspect-ratio: 1; border-radius: 23%; }
   .pic img { width: 100%; height: 100%; border-radius: inherit; display: block; -webkit-user-drag: none; }
-  .games .name { font-size: calc(17px * var(--ui)); font-weight: 700; text-align: center; line-height: 1.2; }
+  /* the big card: the game played last (the first one, before any was played) */
+  .hero { position: relative; display: flex; align-items: center; gap: 18px; padding: 18px; border-radius: 30px; overflow: hidden; isolation: isolate;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .45); transition: transform .08s; }
+  .hero:active, .tile:active { transform: scale(.97); }
+  .hero .back { position: absolute; inset: -30%; width: 160%; height: 160%; object-fit: cover; z-index: -2; filter: blur(30px) saturate(1.15); }
+  .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, rgba(8, 12, 28, .15), rgba(8, 12, 28, .62)); }
+  .hero .pic { width: min(132px, 36%); box-shadow: 0 10px 26px rgba(0, 0, 0, .4); }
+  .hero .txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+  .hero small { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+  .hero b { font-size: 30px; line-height: 1.05; overflow-wrap: anywhere; }
+  .hero .play { margin-top: 10px; align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 20px 0 14px;
+    border-radius: 23px; background: var(--cta); color: var(--cta-ink); font-size: 18px; box-shadow: 0 4px 0 var(--cta-edge); }
+  .hero .play svg { font-size: 26px; }
+  #home h2 { margin: 6px 2px -4px; font-size: 15px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .6; }
+  /* the other games: two in a row on a phone (an odd last one lies across the row), as many as fit on a tablet */
+  .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tile { position: relative; height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 16px 8px 14px;
+    border-radius: 26px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .09); transition: transform .08s; }
+  .tile .glow { position: absolute; top: 18px; left: 50%; width: 100px; height: 100px; margin-left: -50px; border-radius: 30%; filter: blur(24px); opacity: .9; }
+  .tile .pic { width: 96px; }
+  .tile .name { font-size: 17px; text-align: center; line-height: 1.2; overflow-wrap: anywhere; }
+  .games li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .games li:last-child:nth-child(odd) .tile { flex-direction: row; gap: 16px; padding: 14px 18px; }
+  .games li:last-child:nth-child(odd) .glow { top: 50%; left: 18px; margin: -50px 0 0 -2px; }
+  .games li:last-child:nth-child(odd) .name { font-size: 20px; text-align: left; }
+  @media (min-width: 600px) {
+    .games { display: flex; flex-wrap: wrap; justify-content: center; }
+    .games li, .games li:last-child:nth-child(odd) { width: 168px; }
+    .games li:last-child:nth-child(odd) .tile { flex-direction: column; gap: 10px; padding: 16px 8px 14px; }
+    .games li:last-child:nth-child(odd) .glow { top: 18px; left: 50%; margin: 0 0 0 -50px; }
+    .games li:last-child:nth-child(odd) .name { font-size: 17px; text-align: center; }
+  }
   /* what is on the device: a ring while a game downloads, a dot when a new version of it waits */
   .st { position: absolute; right: -6px; bottom: -6px; width: 28px; height: 28px; border-radius: 50%; display: none;
     place-items: center; font-size: 18px; background: var(--bg); color: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
@@ -39,22 +73,27 @@
     border-top-color: #fff; animation: spin .9s linear infinite; }
   .st.update { background: var(--cta); color: var(--cta-ink); }
   @keyframes spin { to { transform: rotate(1turn); } }
-  #offline { margin: auto 0 0; padding-top: 4vh; display: flex; align-items: center; gap: 8px; font-size: 15px; opacity: .75;
-    text-align: center; }
-  #offline svg { font-size: 20px; flex: none; }
+  #offline { margin: auto 0 0; padding-top: 22px; }
+  #offline span { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; text-align: center;
+    background: rgba(255, 255, 255, .08); color: rgba(255, 255, 255, .8); }
+  #offline svg { font-size: 18px; flex: none; }
+  .ib.solid:not(.upd) { background: rgba(255, 255, 255, .12); color: #fff; box-shadow: none; }
 </style>
 </head>
 <body>
 <main id="home" class="screen">
   <div class="bar">
-    <span></span>
+    <h1 data-t="app.name">Games</h1>
     <span class="tools">
       <button class="ib solid upd" id="btnUpdate" data-t-aria="kit.update" hidden><svg><use href="#i-update"/></svg></button>
       <button class="ib solid" id="btnLang" data-t-aria="lang.title"><svg><use href="#i-globe"/></svg></button>
     </span>
   </div>
-  <h1 data-t="app.name">Games</h1>
-  <ul class="games" id="games"></ul>
+  <div class="wrap">
+    <div id="hero"></div>
+    <h2 id="allTitle" data-t="hub.all">All games</h2>
+    <ul class="games" id="games"></ul>
+  </div>
   <p id="offline" hidden></p>
 </main>
 <script type="module" src="client.js"></script>

@@ -6,6 +6,8 @@ export default {
   "hub.allOffline": "すべてのゲームがインターネットなしで遊べます",
   "hub.someOffline": (a, b) => `オフライン準備完了：${a} / ${b}。残りはオンライン時にダウンロードします`,
   "hub.noOffline": "このブラウザーはゲームをオフライン用に保存できません",
+  "hub.continue": "つづきから",
+  "hub.all": "すべてのゲーム",
   "game.snake": "Snake",
   "game.roll": "コロコロ",
   "game.lavka": "Lavochka",

@@ -6,6 +6,8 @@ export default {
   "hub.allOffline": "Alle spellen werken zonder internet",
   "hub.someOffline": (a, b) => `Offline klaar: ${a} van ${b}. De rest downloadt zodra je online bent`,
   "hub.noOffline": "Deze browser kan de spellen niet offline bewaren",
+  "hub.continue": "Verder spelen",
+  "hub.all": "Alle spellen",
   "game.snake": "Snake",
   "game.roll": "Balletje",
   "game.lavka": "Lavochka",

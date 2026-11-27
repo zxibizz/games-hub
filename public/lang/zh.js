@@ -6,6 +6,8 @@ export default {
   "hub.allOffline": "所有游戏都能离线玩",
   "hub.someOffline": (a, b) => `已可离线：${a} / ${b}，其余的会在联网时下载`,
   "hub.noOffline": "此浏览器无法保存游戏供离线使用",
+  "hub.continue": "继续玩",
+  "hub.all": "全部游戏",
   "game.snake": "Snake",
   "game.roll": "滚滚球",
   "game.lavka": "Lavochka",
