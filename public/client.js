@@ -58,7 +58,12 @@ sendNavLog('load');
 here('1');
 $('home').addEventListener('click', (e) => {
   const a = e.target.closest('a[data-id]');
-  if (a) { save(LAST_KEY, a.dataset.id); here('0'); }
+  if (!a) return;
+  save(LAST_KEY, a.dataset.id); here('0');
+  // Installed on an iPhone, the game takes the hub's place in the history instead of being added to it (and the hub
+  // the game's, hubnav.js): the app's history stays one entry long, so the edge swipe "back" has nowhere to go —
+  // in a swipe game it kept firing (the owner, 2026-11-27).
+  if (navigator.standalone === true) { e.preventDefault(); location.replace(a.href); }
 });
 build();
 
