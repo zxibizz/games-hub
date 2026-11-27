@@ -47,24 +47,14 @@
     border-radius: 23px; background: var(--cta); color: var(--cta-ink); font-size: 18px; box-shadow: 0 4px 0 var(--cta-edge); }
   .hero .play svg { font-size: 26px; }
   #home h2 { margin: 6px 2px -4px; font-size: 15px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; opacity: .6; }
-  /* the other games: two in a row on a phone (an odd last one lies across the row), as many as fit on a tablet */
-  .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  /* the other games: two in a row on a phone, as many as fit on a tablet; every tile the same size — a row that is
+     not full is not stretched */
+  .games { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; }
   .tile { position: relative; isolation: isolate; height: 100%; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 16px 8px 14px;
     border-radius: 26px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .09); transition: transform .08s; }
   .tile .glow { position: absolute; top: 18px; left: 50%; width: 100px; height: 100px; margin-left: -50px; border-radius: 30%; filter: blur(24px); opacity: .9; z-index: -1; }
   .tile .pic { width: 96px; }
   .tile .name { font-size: 17px; text-align: center; line-height: 1.2; overflow-wrap: anywhere; }
-  .games li:last-child:nth-child(odd) { grid-column: 1 / -1; }
-  .games li:last-child:nth-child(odd) .tile { flex-direction: row; gap: 16px; padding: 14px 18px; }
-  .games li:last-child:nth-child(odd) .glow { top: 50%; left: 18px; margin: -50px 0 0 -2px; }
-  .games li:last-child:nth-child(odd) .name { font-size: 20px; text-align: left; }
-  @media (min-width: 600px) {
-    .games { display: flex; flex-wrap: wrap; justify-content: center; }
-    .games li, .games li:last-child:nth-child(odd) { width: 168px; }
-    .games li:last-child:nth-child(odd) .tile { flex-direction: column; gap: 10px; padding: 16px 8px 14px; }
-    .games li:last-child:nth-child(odd) .glow { top: 18px; left: 50%; margin: 0 0 0 -50px; }
-    .games li:last-child:nth-child(odd) .name { font-size: 17px; text-align: center; }
-  }
   /* what is on the device: a ring while a game downloads, a dot when a new version of it waits */
   .st { position: absolute; right: -6px; bottom: -6px; width: 28px; height: 28px; border-radius: 50%; display: none;
     place-items: center; font-size: 18px; background: var(--bg); color: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
@@ -74,6 +64,8 @@
   .st.update { background: var(--cta); color: var(--cta-ink); }
   @keyframes spin { to { transform: rotate(1turn); } }
   #offline { margin: auto 0 0; padding-top: 22px; }
+  /* the version: under everything, in the page's flow (the kit pins it to a corner, where it lay over the last tiles) */
+  #home .ver { position: static; margin-top: 10px; align-self: center; }
   #offline span { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 99px; font-size: 14px; text-align: center;
     background: rgba(255, 255, 255, .08); color: rgba(255, 255, 255, .8); }
   #offline svg { font-size: 18px; flex: none; }
