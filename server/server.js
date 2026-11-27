@@ -38,9 +38,28 @@ function forwardHeaders(req, up) {
   return h;
 }
 
+// at most 60 trace lines a minute, whoever sends them
+let navlogAt = 0, navlogN = 0;
+function navlogOk() {
+  const now = Date.now();
+  if (now - navlogAt > 60e3) { navlogAt = now; navlogN = 0; }
+  return ++navlogN <= 60;
+}
+
 export function createServer({ games = new Map(), ...opts } = {}) {
   const kit = kitServer(opts);
   const server = http.createServer((req, res) => {
+    // What happened to the history in a game (public/hubnav.js there keeps a short trace, the hub's page posts it):
+    // one line in the log, to read with `kubectl logs`. Nothing is stored. Small and seldom, or it is dropped.
+    if (req.method === 'POST' && req.url === '/api/navlog') {
+      let body = '', over = false;
+      req.on('data', (c) => { if (body.length + c.length > 20000) { over = true; req.destroy(); } else body += c; });
+      req.on('end', () => {
+        if (!over && navlogOk()) log('navlog ' + body.replace(/[\r\n]+/g, ' '));
+        res.writeHead(204); res.end();
+      });
+      return;
+    }
     const r = route(games, req.url);
     if (!r) { kit.emit('request', req, res); return; }
     if (r.rest === null) { res.writeHead(301, { location: `/${r.id}/${r.query}` }); res.end(); return; }

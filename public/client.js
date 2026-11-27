@@ -43,6 +43,18 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 // history step while it is set was reached by "forward" out of the hub and steps straight back (hubnav.js in the
 // games: back on a game's home screen is the hub, and nothing leads forward).
 const here = (v) => { try { sessionStorage.setItem('hub.here', v); } catch { /* */ } };
+// The trace of the history steps the games keep (hubnav.js) goes to the hub's server whenever the hub is shown, and
+// is forgotten here: on a phone there is no other way to see why a back step went where it did.
+function sendNavLog(why) {
+  try {
+    const raw = sessionStorage.getItem('hubnav.log');
+    if (!raw || raw === '[]') return;
+    sessionStorage.removeItem('hubnav.log');
+    const body = JSON.stringify({ hub: VERSION, why, ua: navigator.userAgent, app: navigator.standalone === true || matchMedia('(display-mode: standalone)').matches, len: history.length, log: JSON.parse(raw) });
+    fetch('api/navlog', { method: 'POST', body, keepalive: true }).catch(() => {});
+  } catch { /* */ }
+}
+sendNavLog('load');
 here('1');
 $('home').addEventListener('click', (e) => {
   const a = e.target.closest('a[data-id]');
@@ -130,6 +142,7 @@ const langNow = () => { try { return localStorage.getItem('hub.lang'); } catch {
 // again, and let the hub update itself
 addEventListener('pageshow', (e) => {
   here('1');
+  if (e.persisted) sendNavLog('back');
   if (!e.persisted) return;
   if (langNow() !== pinned) { location.reload(); return; }
   build(); show();   // the game just played moves to the top

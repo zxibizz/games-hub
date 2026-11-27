@@ -74,6 +74,13 @@ test('proxy: /<id> gets its slash, a redirect of the game stays inside its path'
   assert.equal(r.headers.get('location'), '/snake/there');
 });
 
+test('navlog: a posted trace is taken (204), a huge one is dropped, nothing else is posted to the hub', async () => {
+  const r = await fetch(base + '/api/navlog', { method: 'POST', body: JSON.stringify({ log: [[1, 'roll', 'tap']] }) });
+  assert.equal(r.status, 204);
+  await assert.rejects(fetch(base + '/api/navlog', { method: 'POST', body: 'x'.repeat(50000) }).then((x) => { if (x.status !== 204) throw new Error(String(x.status)); throw new Error('taken'); }));
+  assert.equal((await fetch(base + '/api/other', { method: 'POST', body: '{}' })).status, 405);
+});
+
 test('proxy: a game that does not answer is a 502, not a hang', async () => {
   const r = await fetch(base + '/roll/');
   assert.equal(r.status, 502);
