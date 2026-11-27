@@ -1,0 +1,26 @@
+{
+  "name": "Jogos",
+  "short_name": "Jogos",
+  "description": "Todos os jogos da família num só lugar: sem anúncios, funcionam offline",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141a2b",
+  "theme_color": "#141a2b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

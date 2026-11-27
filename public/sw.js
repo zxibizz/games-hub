@@ -1,0 +1,78 @@
+// The hub's offline cache; the logic is in kit/sw-core.js. tools/release.mjs writes VERSION and ASSETS: run it
+// for every release (`node tools/release.mjs X.Y.Z`) and after adding or removing a file (`--assets`).
+//
+// This worker's scope is the whole address, the games' paths too, but it keeps only the hub: a request for anything
+// that is not one of the hub's own files goes past it to the network (the games' paths, until the game's own worker
+// is there — then that one serves them, its scope being the narrower one). Without this the kit's worker would answer
+// a game's page it does not have with the hub's index.html.
+const VERSION = '0.1.0';
+const ASSETS = [
+  './',
+  'client.js',
+  'games.js',
+  'games/fruit.png',
+  'games/lavka.png',
+  'games/pipes.png',
+  'games/roll.png',
+  'games/snake.png',
+  'icons/apple-touch-icon.png',
+  'icons/favicon-64.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'index.html',
+  'kit/audio.js',
+  'kit/i18n.js',
+  'kit/icons.js',
+  'kit/lang/de.js',
+  'kit/lang/en.js',
+  'kit/lang/es.js',
+  'kit/lang/fr.js',
+  'kit/lang/it.js',
+  'kit/lang/ja.js',
+  'kit/lang/ko.js',
+  'kit/lang/nl.js',
+  'kit/lang/pl.js',
+  'kit/lang/pt.js',
+  'kit/lang/ru.js',
+  'kit/lang/tr.js',
+  'kit/lang/zh.js',
+  'kit/perf.js',
+  'kit/shell.js',
+  'kit/store.js',
+  'kit/sw-core.js',
+  'kit/ui.css',
+  'kit/ui.js',
+  'kit/update.js',
+  'lang.js',
+  'lang/de.js',
+  'lang/en.js',
+  'lang/es.js',
+  'lang/fr.js',
+  'lang/it.js',
+  'lang/ja.js',
+  'lang/ko.js',
+  'lang/nl.js',
+  'lang/pl.js',
+  'lang/pt.js',
+  'lang/ru.js',
+  'lang/tr.js',
+  'lang/zh.js',
+  'manifest.de.webmanifest',
+  'manifest.es.webmanifest',
+  'manifest.fr.webmanifest',
+  'manifest.it.webmanifest',
+  'manifest.ja.webmanifest',
+  'manifest.ko.webmanifest',
+  'manifest.nl.webmanifest',
+  'manifest.pl.webmanifest',
+  'manifest.pt.webmanifest',
+  'manifest.ru.webmanifest',
+  'manifest.tr.webmanifest',
+  'manifest.webmanifest',
+  'manifest.zh.webmanifest',
+  'version.js',
+];
+const OWN = new Set(ASSETS.map((a) => new URL(a, location.href).pathname));
+self.addEventListener('fetch', (e) => { if (!OWN.has(new URL(e.request.url).pathname)) e.stopImmediatePropagation(); });
+importScripts('kit/sw-core.js');
+kitWorker({ app: 'hub', version: VERSION, assets: ASSETS });

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#141a2b">
+<meta name="description" content="">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Games">
+<title>Games</title>
+<link rel="manifest" href="manifest.webmanifest">
+<script>if (navigator.standalone === true) document.documentElement.classList.add('pwa');   // before the first paint: see kit/shell.js</script>
+<link rel="icon" href="icons/favicon-64.png" sizes="64x64">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="kit/ui.css">
+<style>
+  /* the hub's own screen; the shell's rules are in kit/ui.css. A list, not a game: it scrolls when the tiles don't fit */
+  :root { --bg: #141a2b; }
+  html, body { background: radial-gradient(120% 80% at 50% 0%, #22305a 0%, var(--bg) 60%) var(--bg) fixed; }
+  #home { overflow-y: auto; touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+  #home h1 { margin: 2vh 0 0; font-size: calc(34px * var(--ui)); font-weight: 800; letter-spacing: -.01em; }
+  .games { list-style: none; margin: 4vh 0 0; padding: 0; width: min(100%, calc(560px * var(--ui)));
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(132px * var(--ui)), 1fr)); gap: calc(22px * var(--ui)) 14px; }
+  .games a { display: flex; flex-direction: column; align-items: center; gap: 10px; color: #fff; text-decoration: none;
+    -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  .games a:active .pic { transform: scale(.94); }
+  .pic { position: relative; width: calc(104px * var(--ui)); aspect-ratio: 1; border-radius: 24%; transition: transform .08s;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+  .pic img { width: 100%; height: 100%; border-radius: inherit; display: block; -webkit-user-drag: none; }
+  .games .name { font-size: calc(17px * var(--ui)); font-weight: 700; text-align: center; line-height: 1.2; }
+  /* what is on the device: a ring while a game downloads, a dot when a new version of it waits */
+  .st { position: absolute; right: -6px; bottom: -6px; width: 28px; height: 28px; border-radius: 50%; display: none;
+    place-items: center; font-size: 18px; background: var(--bg); color: #fff; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
+  .st.loading, .st.update { display: grid; }
+  .st.loading::after { content: ""; width: 16px; height: 16px; border-radius: 50%; border: 3px solid rgba(255, 255, 255, .25);
+    border-top-color: #fff; animation: spin .9s linear infinite; }
+  .st.update { background: var(--cta); color: var(--cta-ink); }
+  @keyframes spin { to { transform: rotate(1turn); } }
+  #offline { margin: auto 0 0; padding-top: 4vh; display: flex; align-items: center; gap: 8px; font-size: 15px; opacity: .75;
+    text-align: center; }
+  #offline svg { font-size: 20px; flex: none; }
+</style>
+</head>
+<body>
+<main id="home" class="screen">
+  <div class="bar">
+    <span></span>
+    <span class="tools">
+      <button class="ib solid upd" id="btnUpdate" data-t-aria="kit.update" hidden><svg><use href="#i-update"/></svg></button>
+      <button class="ib solid" id="btnLang" data-t-aria="lang.title"><svg><use href="#i-globe"/></svg></button>
+    </span>
+  </div>
+  <h1 data-t="app.name">Games</h1>
+  <ul class="games" id="games"></ul>
+  <p id="offline" hidden></p>
+</main>
+<script type="module" src="client.js"></script>
+</body>
+</html>
