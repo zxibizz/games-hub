@@ -30,6 +30,8 @@ the device for playing offline. No ads. Installed on a phone, it is one icon for
   - `version.js`, `sw.js` — the version and the offline cache (`tools/release.mjs` writes both);
   - `kit/` — the shell from [game-kit](https://github.com/zxibizz/game-kit). **Not edited here**: change it in
     game-kit and run `tools/kit-sync.mjs`.
+- `art/icon.svg` — the hub's icon (four tiles; the picture inside the middle 80 % for maskable icons); the files in
+  `public/icons/` are rendered from it (512, 192, 180, 64 px).
 - `server/server.js` — Node 22 without dependencies: the page (`kit-server.js`) and the proxy to the games, named in
   `HUB_GAMES="snake=http://snake-game.snake-game.svc:8080 roll=http://…"`; nothing else is passed on.
 - `test/` — `node --test test/*.test.js`; `kit.test.js` comes from game-kit, `hub.test.js` checks the proxy and the
