@@ -5,12 +5,13 @@
 // that is not one of the hub's own files goes past it to the network (the games' paths, until the game's own worker
 // is there — then that one serves them, its scope being the narrower one). Without this the kit's worker would answer
 // a game's page it does not have with the hub's index.html.
-const VERSION = '0.1.1';
+const VERSION = '0.1.2';
 const ASSETS = [
   './',
   'client.js',
   'games.js',
   'games/fruit.png',
+  'games/hop.png',
   'games/lavka.png',
   'games/pipes.png',
   'games/roll.png',

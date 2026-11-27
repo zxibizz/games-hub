@@ -11,4 +11,5 @@ export default {
   "game.lavka": "Lavochka",
   "game.fruit": "Fruit Defense",
   "game.pipes": "Tuberías",
+  "game.hop": "Salto",
 };
