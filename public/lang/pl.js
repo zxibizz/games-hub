@@ -18,4 +18,5 @@ export default {
   "game.buttons": "Guziki",
   "game.pile": "Gromadka",
   "game.snip": "Ciach",
+  "game.warp": "Warp",
 };

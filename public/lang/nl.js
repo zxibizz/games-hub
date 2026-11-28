@@ -18,4 +18,5 @@ export default {
   "game.buttons": "Knopen",
   "game.pile": "Op een hoop",
   "game.snip": "Knip",
+  "game.warp": "Warp",
 };

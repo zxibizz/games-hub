@@ -18,4 +18,5 @@ export default {
   "game.buttons": "纽扣",
   "game.pile": "堆堆乐",
   "game.snip": "咔嚓",
+  "game.warp": "跃迁",
 };

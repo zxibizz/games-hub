@@ -18,4 +18,5 @@ export default {
   "game.buttons": "Knöpfe",
   "game.pile": "Tierhaufen",
   "game.snip": "Schnipp",
+  "game.warp": "Warp",
 };

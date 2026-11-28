@@ -18,4 +18,5 @@ export default {
   "game.buttons": "Пуговки",
   "game.pile": "Куча мала",
   "game.snip": "Чик",
+  "game.warp": "Варп",
 };

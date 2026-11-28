@@ -18,4 +18,5 @@ export default {
   "game.buttons": "Boutons",
   "game.pile": "Pêle-mêle",
   "game.snip": "Clac",
+  "game.warp": "Warp",
 };

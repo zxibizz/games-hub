@@ -18,4 +18,5 @@ export default {
   "game.buttons": "ボタン",
   "game.pile": "やまもり",
   "game.snip": "チョキ",
+  "game.warp": "ワープ",
 };
