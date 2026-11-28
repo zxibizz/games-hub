@@ -16,4 +16,5 @@ export default {
   "game.hop": "Hop",
   "game.blocks": "Bloklar",
   "game.buttons": "Düğmeler",
+  "game.pile": "Yığın",
 };

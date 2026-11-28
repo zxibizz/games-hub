@@ -16,4 +16,5 @@ export default {
   "game.hop": "폴짝",
   "game.blocks": "블록",
   "game.buttons": "단추",
+  "game.pile": "와글와글",
 };

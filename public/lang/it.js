@@ -16,4 +16,5 @@ export default {
   "game.hop": "Salta",
   "game.blocks": "Blocchi",
   "game.buttons": "Bottoni",
+  "game.pile": "Mucchio",
 };

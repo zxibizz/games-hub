@@ -16,4 +16,5 @@ export default {
   "game.hop": "Прыг",
   "game.blocks": "Блоки",
   "game.buttons": "Пуговки",
+  "game.pile": "Куча мала",
 };

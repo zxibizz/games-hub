@@ -16,4 +16,5 @@ export default {
   "game.hop": "Salto",
   "game.blocks": "Bloques",
   "game.buttons": "Botones",
+  "game.pile": "Montoncito",
 };

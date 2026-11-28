@@ -16,4 +16,5 @@ export default {
   "game.hop": "ぴょん",
   "game.blocks": "ブロック",
   "game.buttons": "ボタン",
+  "game.pile": "やまもり",
 };

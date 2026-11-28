@@ -16,4 +16,5 @@ export default {
   "game.hop": "跳跳",
   "game.blocks": "方块",
   "game.buttons": "纽扣",
+  "game.pile": "堆堆乐",
 };

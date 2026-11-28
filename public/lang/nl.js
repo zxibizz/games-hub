@@ -16,4 +16,5 @@ export default {
   "game.hop": "Hup",
   "game.blocks": "Blokken",
   "game.buttons": "Knopen",
+  "game.pile": "Op een hoop",
 };
