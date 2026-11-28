@@ -17,4 +17,5 @@ export default {
   "game.blocks": "블록",
   "game.buttons": "단추",
   "game.pile": "와글와글",
+  "game.snip": "싹둑",
 };

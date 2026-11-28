@@ -17,4 +17,5 @@ export default {
   "game.blocks": "Klocki",
   "game.buttons": "Guziki",
   "game.pile": "Gromadka",
+  "game.snip": "Ciach",
 };

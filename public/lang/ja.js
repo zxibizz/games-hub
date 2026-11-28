@@ -17,4 +17,5 @@ export default {
   "game.blocks": "ブロック",
   "game.buttons": "ボタン",
   "game.pile": "やまもり",
+  "game.snip": "チョキ",
 };

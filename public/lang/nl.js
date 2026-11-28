@@ -17,4 +17,5 @@ export default {
   "game.blocks": "Blokken",
   "game.buttons": "Knopen",
   "game.pile": "Op een hoop",
+  "game.snip": "Knip",
 };

@@ -17,4 +17,5 @@ export default {
   "game.blocks": "Bloklar",
   "game.buttons": "Düğmeler",
   "game.pile": "Yığın",
+  "game.snip": "Kırt",
 };

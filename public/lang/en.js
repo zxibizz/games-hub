@@ -18,4 +18,5 @@ export default {
   "game.blocks": "Blocks",
   "game.buttons": "Buttons",
   "game.pile": "Pile Up",
+  "game.snip": "Snip",
 };

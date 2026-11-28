@@ -17,4 +17,5 @@ export default {
   "game.blocks": "Блоки",
   "game.buttons": "Пуговки",
   "game.pile": "Куча мала",
+  "game.snip": "Чик",
 };

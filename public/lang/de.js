@@ -17,4 +17,5 @@ export default {
   "game.blocks": "Blöcke",
   "game.buttons": "Knöpfe",
   "game.pile": "Tierhaufen",
+  "game.snip": "Schnipp",
 };
