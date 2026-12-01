@@ -19,4 +19,5 @@ export default {
   "game.pile": "Yığın",
   "game.snip": "Kırt",
   "game.warp": "Warp",
+  "game.kingdoms": "İki Krallık",
 };

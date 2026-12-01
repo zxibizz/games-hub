@@ -19,4 +19,5 @@ export default {
   "game.pile": "堆堆乐",
   "game.snip": "咔嚓",
   "game.warp": "跃迁",
+  "game.kingdoms": "两个王国",
 };

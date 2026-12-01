@@ -20,4 +20,5 @@ export default {
   "game.pile": "Pile Up",
   "game.snip": "Snip",
   "game.warp": "Warp",
+  "game.kingdoms": "Two Kingdoms",
 };

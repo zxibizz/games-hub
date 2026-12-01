@@ -19,4 +19,5 @@ export default {
   "game.pile": "Pêle-mêle",
   "game.snip": "Clac",
   "game.warp": "Warp",
+  "game.kingdoms": "Deux Royaumes",
 };

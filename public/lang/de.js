@@ -19,4 +19,5 @@ export default {
   "game.pile": "Tierhaufen",
   "game.snip": "Schnipp",
   "game.warp": "Warp",
+  "game.kingdoms": "Zwei Königreiche",
 };

@@ -19,4 +19,5 @@ export default {
   "game.pile": "Montoncito",
   "game.snip": "¡Zas!",
   "game.warp": "Warp",
+  "game.kingdoms": "Dos Reinos",
 };

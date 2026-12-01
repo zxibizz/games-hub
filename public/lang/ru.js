@@ -19,4 +19,5 @@ export default {
   "game.pile": "Куча мала",
   "game.snip": "Чик",
   "game.warp": "Варп",
+  "game.kingdoms": "Два королевства",
 };

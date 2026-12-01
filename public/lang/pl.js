@@ -19,4 +19,5 @@ export default {
   "game.pile": "Gromadka",
   "game.snip": "Ciach",
   "game.warp": "Warp",
+  "game.kingdoms": "Dwa Królestwa",
 };

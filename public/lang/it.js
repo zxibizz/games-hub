@@ -19,4 +19,5 @@ export default {
   "game.pile": "Mucchio",
   "game.snip": "Zac",
   "game.warp": "Warp",
+  "game.kingdoms": "Due Regni",
 };

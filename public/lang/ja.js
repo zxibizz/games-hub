@@ -19,4 +19,5 @@ export default {
   "game.pile": "やまもり",
   "game.snip": "チョキ",
   "game.warp": "ワープ",
+  "game.kingdoms": "二つの王国",
 };

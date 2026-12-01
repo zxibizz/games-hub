@@ -19,4 +19,5 @@ export default {
   "game.pile": "Op een hoop",
   "game.snip": "Knip",
   "game.warp": "Warp",
+  "game.kingdoms": "Twee Koninkrijken",
 };

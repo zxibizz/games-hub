@@ -19,4 +19,5 @@ export default {
   "game.pile": "Montinho",
   "game.snip": "Zás",
   "game.warp": "Warp",
+  "game.kingdoms": "Dois Reinos",
 };
