@@ -24,4 +24,5 @@ export default {
   "game.sort": "Колбочки",
   "game.slide": "Самоцветы",
   "game.sling": "Рогатка",
+  "game.stack": "Башенка",
 };

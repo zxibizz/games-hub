@@ -24,4 +24,5 @@ export default {
   "game.sort": "색깔 물병",
   "game.slide": "보석 밀기",
   "game.sling": "새총",
+  "game.stack": "타워",
 };

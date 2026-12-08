@@ -24,4 +24,5 @@ export default {
   "game.sort": "いろみずびん",
   "game.slide": "ジェムスライド",
   "game.sling": "スリング",
+  "game.stack": "タワー",
 };

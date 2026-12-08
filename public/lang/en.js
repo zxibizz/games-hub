@@ -25,4 +25,5 @@ export default {
   "game.sort": "Flasks",
   "game.slide": "Gem Slide",
   "game.sling": "Sling",
+  "game.stack": "Tower",
 };

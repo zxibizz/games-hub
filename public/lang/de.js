@@ -24,4 +24,5 @@ export default {
   "game.sort": "Kölbchen",
   "game.slide": "Edelsteine",
   "game.sling": "Schleuder",
+  "game.stack": "Turm",
 };

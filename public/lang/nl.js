@@ -24,4 +24,5 @@ export default {
   "game.sort": "Flesjes",
   "game.slide": "Edelstenen",
   "game.sling": "Katapult",
+  "game.stack": "Toren",
 };

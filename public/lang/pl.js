@@ -24,4 +24,5 @@ export default {
   "game.sort": "Kolbki",
   "game.slide": "Klejnoty",
   "game.sling": "Proca",
+  "game.stack": "Wieża",
 };

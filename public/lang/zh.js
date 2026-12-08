@@ -24,4 +24,5 @@ export default {
   "game.sort": "彩水瓶",
   "game.slide": "宝石滑滑",
   "game.sling": "弹弓",
+  "game.stack": "叠高塔",
 };

@@ -24,4 +24,5 @@ export default {
   "game.sort": "Frascos",
   "game.slide": "Gemas",
   "game.sling": "Tirachinas",
+  "game.stack": "Torre",
 };

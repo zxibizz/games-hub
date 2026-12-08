@@ -24,4 +24,5 @@ export default {
   "game.sort": "Provette",
   "game.slide": "Gemme",
   "game.sling": "Fionda",
+  "game.stack": "Torre",
 };

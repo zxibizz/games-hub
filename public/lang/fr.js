@@ -24,4 +24,5 @@ export default {
   "game.sort": "Fioles",
   "game.slide": "Gemmes",
   "game.sling": "Lance-pierre",
+  "game.stack": "Tour",
 };

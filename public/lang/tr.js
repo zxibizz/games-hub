@@ -24,4 +24,5 @@ export default {
   "game.sort": "Şişeler",
   "game.slide": "Mücevherler",
   "game.sling": "Sapan",
+  "game.stack": "Kule",
 };
