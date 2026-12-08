@@ -5,7 +5,7 @@ the device for playing offline. No ads. Installed on a phone, it is one icon for
 
 ## How it works
 
-- **One address.** Each game lives under its own path: `/snake/`, `/roll/`, `/lavka/`, `/fruit/`, `/pipes/`, `/hop/`, `/blocks/`, `/buttons/`, `/pile/`, `/snip/`, `/warp/`, `/kingdoms/`, `/bounce/`. The
+- **One address.** Each game lives under its own path: `/snake/`, `/roll/`, `/lavka/`, `/fruit/`, `/pipes/`, `/hop/`, `/blocks/`, `/buttons/`, `/pile/`, `/snip/`, `/warp/`, `/kingdoms/`, `/bounce/`, `/sort/`. The
   hub's server passes `/<id>/…` to the game's own server as `/…` (WebSockets too: snake's rooms) — the games are not
   copied here and are released on their own, as before. Their files are all relative, so a game does not know it is
   inside the hub; on its own subdomain it works as it always did. Lavka is hidden for now (not ready): no tile, not
@@ -16,7 +16,7 @@ the device for playing offline. No ads. Installed on a phone, it is one icon for
   worker for a new version, so updates come down while the hub is open; the game shows its own update button. The
   hub's own worker (`public/sw.js`) keeps only the hub's files and lets everything else pass.
 - **Back to the hub.** Each game shows a button (a link to `../`) when its page is not at the root of the address.
-- **Saves** stay in each game's own keys (`zmeigrad*`, `roll.*`, `lavka-*`, `fruit.*`, `pipes.*`, `hop.*`, `blocks.*`, `buttons.*`, `pile.*`, `snip.*`, `warp.*`, `kingdoms.*`, `bounce.*`): no clash on one
+- **Saves** stay in each game's own keys (`zmeigrad*`, `roll.*`, `lavka-*`, `fruit.*`, `pipes.*`, `hop.*`, `blocks.*`, `buttons.*`, `pile.*`, `snip.*`, `warp.*`, `kingdoms.*`, `bounce.*`, `sort.*`): no clash on one
   address. Saves made on a game's subdomain stay there — the hub starts each game afresh.
 - Music is cached by each game when a track is first played, as before: offline before that, a game plays silent.
 

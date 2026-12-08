@@ -22,4 +22,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "Two Kingdoms",
   "game.bounce": "Bounce",
+  "game.sort": "Flasks",
 };

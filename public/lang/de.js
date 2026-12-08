@@ -21,4 +21,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "Zwei Königreiche",
   "game.bounce": "Abprall",
+  "game.sort": "Kölbchen",
 };

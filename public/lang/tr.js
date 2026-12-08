@@ -21,4 +21,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "İki Krallık",
   "game.bounce": "Sektir",
+  "game.sort": "Şişeler",
 };

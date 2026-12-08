@@ -21,4 +21,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "Due Regni",
   "game.bounce": "Rimbalzo",
+  "game.sort": "Provette",
 };

@@ -21,4 +21,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "Dois Reinos",
   "game.bounce": "Rebote",
+  "game.sort": "Frascos",
 };

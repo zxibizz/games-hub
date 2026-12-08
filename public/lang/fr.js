@@ -21,4 +21,5 @@ export default {
   "game.warp": "Warp",
   "game.kingdoms": "Deux Royaumes",
   "game.bounce": "Rebond",
+  "game.sort": "Fioles",
 };

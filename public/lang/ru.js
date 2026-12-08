@@ -21,4 +21,5 @@ export default {
   "game.warp": "Варп",
   "game.kingdoms": "Два королевства",
   "game.bounce": "Отскок",
+  "game.sort": "Колбочки",
 };

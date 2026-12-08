@@ -21,4 +21,5 @@ export default {
   "game.warp": "跃迁",
   "game.kingdoms": "两个王国",
   "game.bounce": "弹弹球",
+  "game.sort": "彩珠瓶",
 };
