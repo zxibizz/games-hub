@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Odbijanka",
   "game.sort": "Kolbki",
   "game.slide": "Klejnoty",
+  "game.sling": "Proca",
 };

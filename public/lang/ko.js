@@ -23,4 +23,5 @@ export default {
   "game.bounce": "바운스",
   "game.sort": "구슬 병",
   "game.slide": "보석 밀기",
+  "game.sling": "새총",
 };

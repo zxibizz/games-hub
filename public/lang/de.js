@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Abprall",
   "game.sort": "Kölbchen",
   "game.slide": "Edelsteine",
+  "game.sling": "Schleuder",
 };

@@ -23,4 +23,5 @@ export default {
   "game.bounce": "弹弹球",
   "game.sort": "彩珠瓶",
   "game.slide": "宝石滑滑",
+  "game.sling": "弹弓",
 };

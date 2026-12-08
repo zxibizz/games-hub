@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Rebond",
   "game.sort": "Fioles",
   "game.slide": "Gemmes",
+  "game.sling": "Lance-pierre",
 };

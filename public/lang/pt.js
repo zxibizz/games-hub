@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Rebote",
   "game.sort": "Frascos",
   "game.slide": "Gemas",
+  "game.sling": "Estilingue",
 };

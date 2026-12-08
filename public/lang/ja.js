@@ -23,4 +23,5 @@ export default {
   "game.bounce": "バウンス",
   "game.sort": "ビー玉びん",
   "game.slide": "ジェムスライド",
+  "game.sling": "スリング",
 };

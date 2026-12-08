@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Sektir",
   "game.sort": "Şişeler",
   "game.slide": "Mücevherler",
+  "game.sling": "Sapan",
 };

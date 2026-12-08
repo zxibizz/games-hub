@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Rimbalzo",
   "game.sort": "Provette",
   "game.slide": "Gemme",
+  "game.sling": "Fionda",
 };

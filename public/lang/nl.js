@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Stuiter",
   "game.sort": "Flesjes",
   "game.slide": "Edelstenen",
+  "game.sling": "Katapult",
 };

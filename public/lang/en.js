@@ -24,4 +24,5 @@ export default {
   "game.bounce": "Bounce",
   "game.sort": "Flasks",
   "game.slide": "Gem Slide",
+  "game.sling": "Sling",
 };

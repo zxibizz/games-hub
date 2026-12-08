@@ -23,4 +23,5 @@ export default {
   "game.bounce": "Отскок",
   "game.sort": "Колбочки",
   "game.slide": "Самоцветы",
+  "game.sling": "Рогатка",
 };
