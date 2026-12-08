@@ -25,4 +25,5 @@ export default {
   "game.slide": "Gemme",
   "game.sling": "Fionda",
   "game.stack": "Torre",
+  "game.bubbles": "Bolle",
 };

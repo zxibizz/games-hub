@@ -25,4 +25,5 @@ export default {
   "game.slide": "Edelsteine",
   "game.sling": "Schleuder",
   "game.stack": "Turm",
+  "game.bubbles": "Blasen",
 };

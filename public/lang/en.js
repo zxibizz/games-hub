@@ -26,4 +26,5 @@ export default {
   "game.slide": "Gem Slide",
   "game.sling": "Sling",
   "game.stack": "Tower",
+  "game.bubbles": "Bubbles",
 };

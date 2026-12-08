@@ -25,4 +25,5 @@ export default {
   "game.slide": "Самоцветы",
   "game.sling": "Рогатка",
   "game.stack": "Башенка",
+  "game.bubbles": "Пузырьки",
 };

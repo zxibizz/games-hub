@@ -25,4 +25,5 @@ export default {
   "game.slide": "Klejnoty",
   "game.sling": "Proca",
   "game.stack": "Wieża",
+  "game.bubbles": "Bańki",
 };

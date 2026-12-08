@@ -25,4 +25,5 @@ export default {
   "game.slide": "Gemmes",
   "game.sling": "Lance-pierre",
   "game.stack": "Tour",
+  "game.bubbles": "Bulles",
 };

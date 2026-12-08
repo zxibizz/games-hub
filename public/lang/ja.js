@@ -25,4 +25,5 @@ export default {
   "game.slide": "ジェムスライド",
   "game.sling": "スリング",
   "game.stack": "タワー",
+  "game.bubbles": "バブル",
 };

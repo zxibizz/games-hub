@@ -25,4 +25,5 @@ export default {
   "game.slide": "宝石滑滑",
   "game.sling": "弹弓",
   "game.stack": "叠高塔",
+  "game.bubbles": "泡泡",
 };

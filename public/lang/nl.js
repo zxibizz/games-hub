@@ -25,4 +25,5 @@ export default {
   "game.slide": "Edelstenen",
   "game.sling": "Katapult",
   "game.stack": "Toren",
+  "game.bubbles": "Bellen",
 };

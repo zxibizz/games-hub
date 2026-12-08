@@ -25,4 +25,5 @@ export default {
   "game.slide": "Mücevherler",
   "game.sling": "Sapan",
   "game.stack": "Kule",
+  "game.bubbles": "Baloncuklar",
 };
