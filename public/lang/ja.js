@@ -21,7 +21,7 @@ export default {
   "game.warp": "ワープ",
   "game.kingdoms": "二つの王国",
   "game.bounce": "バウンス",
-  "game.sort": "ビー玉びん",
+  "game.sort": "いろみずびん",
   "game.slide": "ジェムスライド",
   "game.sling": "スリング",
 };

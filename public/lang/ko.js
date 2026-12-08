@@ -21,7 +21,7 @@ export default {
   "game.warp": "워프",
   "game.kingdoms": "두 왕국",
   "game.bounce": "바운스",
-  "game.sort": "구슬 병",
+  "game.sort": "색깔 물병",
   "game.slide": "보석 밀기",
   "game.sling": "새총",
 };
