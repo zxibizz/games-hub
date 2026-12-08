@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "İki Krallık",
   "game.bounce": "Sektir",
   "game.sort": "Şişeler",
+  "game.slide": "Mücevherler",
 };

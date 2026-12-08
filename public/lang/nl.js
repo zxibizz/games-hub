@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Twee Koninkrijken",
   "game.bounce": "Stuiter",
   "game.sort": "Flesjes",
+  "game.slide": "Edelstenen",
 };

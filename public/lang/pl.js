@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Dwa Królestwa",
   "game.bounce": "Odbijanka",
   "game.sort": "Kolbki",
+  "game.slide": "Klejnoty",
 };

@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Два королевства",
   "game.bounce": "Отскок",
   "game.sort": "Колбочки",
+  "game.slide": "Самоцветы",
 };

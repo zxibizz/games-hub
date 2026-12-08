@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Dois Reinos",
   "game.bounce": "Rebote",
   "game.sort": "Frascos",
+  "game.slide": "Gemas",
 };

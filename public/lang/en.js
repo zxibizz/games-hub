@@ -23,4 +23,5 @@ export default {
   "game.kingdoms": "Two Kingdoms",
   "game.bounce": "Bounce",
   "game.sort": "Flasks",
+  "game.slide": "Gem Slide",
 };

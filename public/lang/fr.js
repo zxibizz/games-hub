@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Deux Royaumes",
   "game.bounce": "Rebond",
   "game.sort": "Fioles",
+  "game.slide": "Gemmes",
 };

@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "两个王国",
   "game.bounce": "弹弹球",
   "game.sort": "彩珠瓶",
+  "game.slide": "宝石滑滑",
 };

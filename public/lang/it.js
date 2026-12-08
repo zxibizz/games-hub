@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "Due Regni",
   "game.bounce": "Rimbalzo",
   "game.sort": "Provette",
+  "game.slide": "Gemme",
 };

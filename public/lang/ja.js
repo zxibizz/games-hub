@@ -22,4 +22,5 @@ export default {
   "game.kingdoms": "二つの王国",
   "game.bounce": "バウンス",
   "game.sort": "ビー玉びん",
+  "game.slide": "ジェムスライド",
 };
