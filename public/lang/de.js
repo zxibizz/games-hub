@@ -20,4 +20,5 @@ export default {
   "game.snip": "Schnipp",
   "game.warp": "Warp",
   "game.kingdoms": "Zwei Königreiche",
+  "game.bounce": "Abprall",
 };

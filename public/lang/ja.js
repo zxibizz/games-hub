@@ -20,4 +20,5 @@ export default {
   "game.snip": "チョキ",
   "game.warp": "ワープ",
   "game.kingdoms": "二つの王国",
+  "game.bounce": "バウンス",
 };

@@ -20,4 +20,5 @@ export default {
   "game.snip": "싹둑",
   "game.warp": "워프",
   "game.kingdoms": "두 왕국",
+  "game.bounce": "바운스",
 };

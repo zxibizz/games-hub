@@ -20,4 +20,5 @@ export default {
   "game.snip": "Clac",
   "game.warp": "Warp",
   "game.kingdoms": "Deux Royaumes",
+  "game.bounce": "Rebond",
 };

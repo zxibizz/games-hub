@@ -20,4 +20,5 @@ export default {
   "game.snip": "¡Zas!",
   "game.warp": "Warp",
   "game.kingdoms": "Dos Reinos",
+  "game.bounce": "Rebote",
 };

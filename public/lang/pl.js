@@ -20,4 +20,5 @@ export default {
   "game.snip": "Ciach",
   "game.warp": "Warp",
   "game.kingdoms": "Dwa Królestwa",
+  "game.bounce": "Odbijanka",
 };

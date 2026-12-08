@@ -20,4 +20,5 @@ export default {
   "game.snip": "Чик",
   "game.warp": "Варп",
   "game.kingdoms": "Два королевства",
+  "game.bounce": "Отскок",
 };

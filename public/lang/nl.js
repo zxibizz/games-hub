@@ -20,4 +20,5 @@ export default {
   "game.snip": "Knip",
   "game.warp": "Warp",
   "game.kingdoms": "Twee Koninkrijken",
+  "game.bounce": "Stuiter",
 };

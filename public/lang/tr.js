@@ -20,4 +20,5 @@ export default {
   "game.snip": "Kırt",
   "game.warp": "Warp",
   "game.kingdoms": "İki Krallık",
+  "game.bounce": "Sektir",
 };
