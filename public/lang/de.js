@@ -26,4 +26,5 @@ export default {
   "game.sling": "Schleuder",
   "game.stack": "Turm",
   "game.bubbles": "Blasen",
+  "game.slice": "Wusch",
 };

@@ -26,4 +26,5 @@ export default {
   "game.sling": "Sapan",
   "game.stack": "Kule",
   "game.bubbles": "Baloncuklar",
+  "game.slice": "Kes Kes",
 };

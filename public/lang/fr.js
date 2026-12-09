@@ -26,4 +26,5 @@ export default {
   "game.sling": "Lance-pierre",
   "game.stack": "Tour",
   "game.bubbles": "Bulles",
+  "game.slice": "Tchac",
 };

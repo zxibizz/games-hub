@@ -26,4 +26,5 @@ export default {
   "game.sling": "새총",
   "game.stack": "타워",
   "game.bubbles": "버블",
+  "game.slice": "싹둑",
 };

@@ -26,4 +26,5 @@ export default {
   "game.sling": "Рогатка",
   "game.stack": "Башенка",
   "game.bubbles": "Пузырьки",
+  "game.slice": "Вжух",
 };

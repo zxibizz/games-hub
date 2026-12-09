@@ -26,4 +26,5 @@ export default {
   "game.sling": "弹弓",
   "game.stack": "叠高塔",
   "game.bubbles": "泡泡",
+  "game.slice": "切切乐",
 };

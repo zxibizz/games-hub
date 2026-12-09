@@ -26,4 +26,5 @@ export default {
   "game.sling": "Estilingue",
   "game.stack": "Torre",
   "game.bubbles": "Bolhas",
+  "game.slice": "Zás",
 };

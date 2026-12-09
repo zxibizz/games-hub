@@ -26,4 +26,5 @@ export default {
   "game.sling": "Katapult",
   "game.stack": "Toren",
   "game.bubbles": "Bellen",
+  "game.slice": "Zwiep",
 };

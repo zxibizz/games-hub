@@ -27,4 +27,5 @@ export default {
   "game.sling": "Sling",
   "game.stack": "Tower",
   "game.bubbles": "Bubbles",
+  "game.slice": "Swish",
 };

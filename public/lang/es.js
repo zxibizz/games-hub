@@ -26,4 +26,5 @@ export default {
   "game.sling": "Tirachinas",
   "game.stack": "Torre",
   "game.bubbles": "Burbujas",
+  "game.slice": "Zas",
 };

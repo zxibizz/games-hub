@@ -26,4 +26,5 @@ export default {
   "game.sling": "Proca",
   "game.stack": "Wieża",
   "game.bubbles": "Bańki",
+  "game.slice": "Ciach",
 };

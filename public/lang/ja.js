@@ -26,4 +26,5 @@ export default {
   "game.sling": "スリング",
   "game.stack": "タワー",
   "game.bubbles": "バブル",
+  "game.slice": "スパッ",
 };
