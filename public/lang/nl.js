@@ -29,4 +29,5 @@ export default {
   "game.slice": "Zwiep",
   "game.paint": "Verf",
   "game.tiles": "Tegeltrio",
+  "game.pairs": "Paartjes",
 };

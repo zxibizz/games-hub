@@ -29,4 +29,5 @@ export default {
   "game.slice": "Zac",
   "game.paint": "Dipingi",
   "game.tiles": "Tris di tessere",
+  "game.pairs": "Coppie",
 };

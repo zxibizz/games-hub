@@ -29,4 +29,5 @@ export default {
   "game.slice": "Ciach",
   "game.paint": "Maluj",
   "game.tiles": "Trójki kafelków",
+  "game.pairs": "Pary",
 };

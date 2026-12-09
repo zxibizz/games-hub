@@ -30,4 +30,5 @@ export default {
   "game.slice": "Swish",
   "game.paint": "Paint",
   "game.tiles": "Tile Trio",
+  "game.pairs": "Pairs",
 };

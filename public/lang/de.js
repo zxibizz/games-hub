@@ -29,4 +29,5 @@ export default {
   "game.slice": "Wusch",
   "game.paint": "Malen",
   "game.tiles": "Plättchen-Trio",
+  "game.pairs": "Paare",
 };

@@ -29,4 +29,5 @@ export default {
   "game.slice": "Zás",
   "game.paint": "Pinta",
   "game.tiles": "Trio de peças",
+  "game.pairs": "Pares",
 };

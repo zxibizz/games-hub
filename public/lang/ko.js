@@ -29,4 +29,5 @@ export default {
   "game.slice": "싹둑",
   "game.paint": "색칠 미로",
   "game.tiles": "타일 트리오",
+  "game.pairs": "짝 찾기",
 };

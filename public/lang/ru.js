@@ -29,4 +29,5 @@ export default {
   "game.slice": "Вжух",
   "game.paint": "Закрась",
   "game.tiles": "Плиточки",
+  "game.pairs": "Парочки",
 };

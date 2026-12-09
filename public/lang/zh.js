@@ -29,4 +29,5 @@ export default {
   "game.slice": "切切乐",
   "game.paint": "涂涂乐",
   "game.tiles": "三消方块",
+  "game.pairs": "翻牌配对",
 };

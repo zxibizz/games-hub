@@ -29,4 +29,5 @@ export default {
   "game.slice": "Kes Kes",
   "game.paint": "Boya",
   "game.tiles": "Taş Üçlüsü",
+  "game.pairs": "Eşini Bul",
 };

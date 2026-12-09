@@ -29,4 +29,5 @@ export default {
   "game.slice": "スパッ",
   "game.paint": "ぬりぬり",
   "game.tiles": "タイルトリオ",
+  "game.pairs": "ペアさがし",
 };

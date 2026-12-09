@@ -29,4 +29,5 @@ export default {
   "game.slice": "Tchac",
   "game.paint": "Peins",
   "game.tiles": "Trio de tuiles",
+  "game.pairs": "Paires",
 };
