@@ -30,4 +30,5 @@ export default {
   "game.paint": "Verf",
   "game.tiles": "Tegeltrio",
   "game.pairs": "Paartjes",
+  "game.parking": "Parkeren",
 };

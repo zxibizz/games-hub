@@ -30,4 +30,5 @@ export default {
   "game.paint": "Boya",
   "game.tiles": "Taş Üçlüsü",
   "game.pairs": "Eşini Bul",
+  "game.parking": "Otopark",
 };

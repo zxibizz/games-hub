@@ -30,4 +30,5 @@ export default {
   "game.paint": "Закрась",
   "game.tiles": "Плиточки",
   "game.pairs": "Парочки",
+  "game.parking": "Парковка",
 };

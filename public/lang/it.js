@@ -30,4 +30,5 @@ export default {
   "game.paint": "Dipingi",
   "game.tiles": "Tris di tessere",
   "game.pairs": "Coppie",
+  "game.parking": "Parcheggio",
 };

@@ -30,4 +30,5 @@ export default {
   "game.paint": "ぬりぬり",
   "game.tiles": "タイルトリオ",
   "game.pairs": "ペアさがし",
+  "game.parking": "パーキング",
 };

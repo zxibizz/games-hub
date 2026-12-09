@@ -30,4 +30,5 @@ export default {
   "game.paint": "Pinta",
   "game.tiles": "Trío de fichas",
   "game.pairs": "Parejas",
+  "game.parking": "Aparcamiento",
 };
