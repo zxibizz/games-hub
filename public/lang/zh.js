@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "泡泡",
   "game.slice": "切切乐",
   "game.paint": "涂涂乐",
+  "game.tiles": "三消方块",
 };

@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "バブル",
   "game.slice": "スパッ",
   "game.paint": "ぬりぬり",
+  "game.tiles": "タイルトリオ",
 };

@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Burbujas",
   "game.slice": "Zas",
   "game.paint": "Pinta",
+  "game.tiles": "Trío de fichas",
 };

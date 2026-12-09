@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Пузырьки",
   "game.slice": "Вжух",
   "game.paint": "Закрась",
+  "game.tiles": "Плиточки",
 };

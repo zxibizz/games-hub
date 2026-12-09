@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Blasen",
   "game.slice": "Wusch",
   "game.paint": "Malen",
+  "game.tiles": "Plättchen-Trio",
 };

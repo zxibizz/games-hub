@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Bolle",
   "game.slice": "Zac",
   "game.paint": "Dipingi",
+  "game.tiles": "Tris di tessere",
 };

@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Bańki",
   "game.slice": "Ciach",
   "game.paint": "Maluj",
+  "game.tiles": "Trójki kafelków",
 };

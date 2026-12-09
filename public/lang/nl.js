@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Bellen",
   "game.slice": "Zwiep",
   "game.paint": "Verf",
+  "game.tiles": "Tegeltrio",
 };

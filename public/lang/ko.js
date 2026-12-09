@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "버블",
   "game.slice": "싹둑",
   "game.paint": "색칠 미로",
+  "game.tiles": "타일 트리오",
 };

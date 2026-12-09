@@ -29,4 +29,5 @@ export default {
   "game.bubbles": "Bubbles",
   "game.slice": "Swish",
   "game.paint": "Paint",
+  "game.tiles": "Tile Trio",
 };

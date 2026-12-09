@@ -28,4 +28,5 @@ export default {
   "game.bubbles": "Baloncuklar",
   "game.slice": "Kes Kes",
   "game.paint": "Boya",
+  "game.tiles": "Taş Üçlüsü",
 };
