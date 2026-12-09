@@ -27,4 +27,5 @@ export default {
   "game.stack": "Kule",
   "game.bubbles": "Baloncuklar",
   "game.slice": "Kes Kes",
+  "game.paint": "Boya",
 };

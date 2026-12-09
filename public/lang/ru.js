@@ -27,4 +27,5 @@ export default {
   "game.stack": "Башенка",
   "game.bubbles": "Пузырьки",
   "game.slice": "Вжух",
+  "game.paint": "Закрась",
 };

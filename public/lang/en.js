@@ -28,4 +28,5 @@ export default {
   "game.stack": "Tower",
   "game.bubbles": "Bubbles",
   "game.slice": "Swish",
+  "game.paint": "Paint",
 };

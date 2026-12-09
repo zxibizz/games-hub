@@ -27,4 +27,5 @@ export default {
   "game.stack": "타워",
   "game.bubbles": "버블",
   "game.slice": "싹둑",
+  "game.paint": "색칠 미로",
 };

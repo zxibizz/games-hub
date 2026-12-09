@@ -27,4 +27,5 @@ export default {
   "game.stack": "Tour",
   "game.bubbles": "Bulles",
   "game.slice": "Tchac",
+  "game.paint": "Peins",
 };

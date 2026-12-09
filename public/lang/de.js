@@ -27,4 +27,5 @@ export default {
   "game.stack": "Turm",
   "game.bubbles": "Blasen",
   "game.slice": "Wusch",
+  "game.paint": "Malen",
 };

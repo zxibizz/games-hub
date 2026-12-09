@@ -27,4 +27,5 @@ export default {
   "game.stack": "叠高塔",
   "game.bubbles": "泡泡",
   "game.slice": "切切乐",
+  "game.paint": "涂涂乐",
 };

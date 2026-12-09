@@ -27,4 +27,5 @@ export default {
   "game.stack": "Toren",
   "game.bubbles": "Bellen",
   "game.slice": "Zwiep",
+  "game.paint": "Verf",
 };

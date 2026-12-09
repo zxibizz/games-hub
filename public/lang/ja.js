@@ -27,4 +27,5 @@ export default {
   "game.stack": "タワー",
   "game.bubbles": "バブル",
   "game.slice": "スパッ",
+  "game.paint": "ぬりぬり",
 };
