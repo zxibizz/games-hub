@@ -28,16 +28,18 @@ function build() {
   const stored = load(LAST_KEY, 1, null);
   const last = GAMES.includes(stored) ? stored : null, top = last || GAMES[0];
   const pic = (id) => `<span class="pic"><img src="games/${id}.png" alt=""><span class="st"></span></span>`;
-  $('hero').innerHTML = `<a class="hero" href="${top}/" data-id="${top}"><img class="back" src="games/${top}.png" alt="">${pic(top)}` +
-    `<span class="txt">${last ? `<small>${esc(t('hub.continue'))}</small>` : ''}<b>${esc(t('game.' + top))}</b>` +
+  $('hero').innerHTML = `<a class="hero" href="${top}/" data-id="${top}">${pic(top)}` +
+    `<span class="txt">${last ? `<small>${esc(t('hub.continue'))}</small>` : ''}<b style="--n:${longest(t('game.' + top))}">${esc(t('game.' + top))}</b>` +
     `<span class="play">${icon('play')}${esc(t('kit.play'))}</span></span></a>`;
   const rest = GAMES.filter((id) => id !== top);
-  $('games').innerHTML = rest.map((id) => `<li><a class="tile" href="${id}/" data-id="${id}"><img class="glow" src="games/${id}.png" alt="">${pic(id)}` +
+  $('games').innerHTML = rest.map((id) => `<li><a class="tile" href="${id}/" data-id="${id}">${pic(id)}` +
     `<span class="name">${esc(t('game.' + id))}</span></a></li>`).join('');
   $('allTitle').hidden = !rest.length;
   tiles.clear();
   for (const a of $('home').querySelectorAll('a[data-id]')) tiles.set(a.dataset.id, a.querySelector('.st'));
 }
+// the letters of the longest word (Chinese, Japanese and Korean may break anywhere)
+const longest = (s) => Math.max(1, ...String(s).split(/[\s\u3000-\u9fff\uac00-\ud7af]+/).map((w) => w.length));
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 // `hub.here` (in the tab's own storage) says the hub is the page on the screen: a game's page that is shown by a
 // history step while it is set was reached by "forward" out of the hub and steps straight back (hubnav.js in the
@@ -74,9 +76,9 @@ build();
 const state = new Map();
 function show() {
   for (const [id, st] of tiles) {
-    const s = state.get(id);
-    st.className = 'st' + (s === 'loading' || s === 'update' ? ' ' + s : '');
-    st.innerHTML = s === 'update' ? icon('update') : '';
+    const waits = state.get(id) === 'update';
+    st.className = waits ? 'st update' : 'st';
+    st.innerHTML = waits ? icon('update') : '';
   }
   const note = $('offline');
   if (!('serviceWorker' in navigator)) { note.hidden = false; note.innerHTML = `<span>${esc(t('hub.noOffline'))}</span>`; return; }
@@ -136,7 +138,7 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     setInterval(apply, 5000);   // (it waited for a sheet to close)
   }).catch(() => {});
 }
-versionLabel($('home'), VERSION);
+versionLabel($('foot'), VERSION);
 document.title = t('app.name');
 show();
 keepGames();
