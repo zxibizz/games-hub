@@ -5,7 +5,7 @@
 // that is not one of the hub's own files goes past it to the network (the games' paths, until the game's own worker
 // is there — then that one serves them, its scope being the narrower one). Without this the kit's worker would answer
 // a game's page it does not have with the hub's index.html.
-const VERSION = '0.3.0';
+const VERSION = '0.3.1';
 const ASSETS = [
   './',
   'client.js',
@@ -17,9 +17,7 @@ const ASSETS = [
   'games/bounce.png',
   'games/bubbles.png',
   'games/buttons.png',
-  'games/fruit.png',
   'games/hop.png',
-  'games/kingdoms.png',
   'games/paint.png',
   'games/pairs.png',
   'games/parking.png',
@@ -34,7 +32,6 @@ const ASSETS = [
   'games/sort.png',
   'games/stack.png',
   'games/tiles.png',
-  'games/warp.png',
   'icons/apple-touch-icon.png',
   'icons/favicon-64.png',
   'icons/icon-192.png',

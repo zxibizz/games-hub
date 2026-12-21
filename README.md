@@ -8,8 +8,8 @@ the device for playing offline. No ads. Installed on a phone, it is one icon for
 - **One address.** Each game lives under its own path: `/snake/`, `/roll/`, `/lavka/`, `/fruit/`, `/pipes/`, `/hop/`, `/blocks/`, `/buttons/`, `/pile/`, `/snip/`, `/warp/`, `/kingdoms/`, `/bounce/`, `/sort/`, `/slide/`, `/sling/`. The
   hub's server passes `/<id>/…` to the game's own server as `/…` (WebSockets too: snake's rooms) — the games are not
   copied here and are released on their own, as before. Their files are all relative, so a game does not know it is
-  inside the hub; on its own subdomain it works as it always did. Lavka is hidden for now (not ready): no tile, not
-  kept offline, but still behind `/lavka/`.
+  inside the hub; on its own subdomain it works as it always did. Lavka (not ready), Fruit
+  Defense, Warp and Two Kingdoms are hidden: no tile, not kept offline, but still behind their paths.
 - **Offline.** A service worker and the data on the device belong to an address, so only on one address can the hub
   keep every game: on its first visit it registers each game's own worker (`<id>/sw.js`, scope `<id>/`), which
   downloads that game's files exactly as a visit to the game would. Each time the hub is opened it asks every game's

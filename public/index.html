@@ -36,15 +36,17 @@
   .top > svg { position: absolute; left: 0; bottom: -1px; width: 100%; height: calc(100% + 1px); }
   .top .s { fill: none; stroke: #1d5664; stroke-opacity: .026; }
   .top::before { content: ""; position: absolute; z-index: 1; left: 0; right: 0; top: -600px; height: 600px; background: var(--sky); }
-  /* installed on an iPhone the clock is white: a darker sheet lies under it, outside the scroll so that it stays */
+  /* installed on an iPhone before iOS 26 the clock is white: a darker sheet lies under it, outside the scroll so that it stays.
+     iOS 26 (it knows anchor-name) frosts the page there itself and has a dark clock: the sheet would only make it murky */
   .clock { display: none; --h: max(0px, calc(var(--top) - 16px)); position: absolute; top: 0; left: 0; right: 0; height: var(--h); pointer-events: none;
     background: #2f7486; box-shadow: 0 min(2px, var(--h)) min(6px, var(--h)) rgba(29, 86, 100, .4); }
-  .pwa .clock { display: block; }
+  @supports not (anchor-name: --a) { .pwa .clock { display: block; } }
   #home h1 { margin: 0; font-size: 36px; line-height: 1.2; font-weight: 800; letter-spacing: -.01em; }
   .ib.solid:not(.upd) { background: var(--paper); color: var(--accent); box-shadow: 0 2px 0 var(--rim), 0 5px 9px rgba(29, 86, 100, .25); }
-  .pic { position: relative; display: block; box-sizing: border-box; aspect-ratio: 1; padding: 5px; border-radius: 25%; background: var(--paper);
+  /* the picture makes the square, not the frame: Safari counts the padding twice in a frame with aspect-ratio and stretches it */
+  .pic { position: relative; display: block; box-sizing: border-box; padding: 5px; border-radius: 25%; background: var(--paper);
     box-shadow: 0 1px 0 var(--rim), 0 5px 9px rgba(90, 69, 40, .16); }
-  .pic img { width: 100%; height: 100%; border-radius: 22%; display: block; -webkit-user-drag: none; }
+  .pic img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 22%; display: block; -webkit-user-drag: none; }
   .hero:active, .tile:active { transform: scale(.97); }
   .hero, .tile { transition: transform .08s; }
   #home a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; border-radius: 20px; }
