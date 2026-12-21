@@ -31,5 +31,5 @@ export default {
   "game.paint": "Paint",
   "game.tiles": "Tile Trio",
   "game.pairs": "Pairs",
-  "game.parking": "Parking",
+  "game.parking": "Tangle",
 };
