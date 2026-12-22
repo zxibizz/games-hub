@@ -16,7 +16,7 @@ export default {
   "game.hop": "Hup",
   "game.blocks": "Blokken",
   "game.buttons": "Knopen",
-  "game.pile": "Op een hoop",
+  "game.pile": "Zoetekauw",
   "game.snip": "Knip",
   "game.warp": "Warp",
   "game.kingdoms": "Twee Koninkrijken",

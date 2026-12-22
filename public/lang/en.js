@@ -17,7 +17,7 @@ export default {
   "game.hop": "Hop",
   "game.blocks": "Blocks",
   "game.buttons": "Buttons",
-  "game.pile": "Pile Up",
+  "game.pile": "Sweet Tooth",
   "game.snip": "Snip",
   "game.warp": "Warp",
   "game.kingdoms": "Two Kingdoms",

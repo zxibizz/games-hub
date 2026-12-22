@@ -16,7 +16,7 @@ export default {
   "game.hop": "폴짝",
   "game.blocks": "블록",
   "game.buttons": "단추",
-  "game.pile": "와글와글",
+  "game.pile": "달콤가게",
   "game.snip": "싹둑",
   "game.warp": "워프",
   "game.kingdoms": "두 왕국",

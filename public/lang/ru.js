@@ -16,7 +16,7 @@ export default {
   "game.hop": "Прыг",
   "game.blocks": "Блоки",
   "game.buttons": "Пуговки",
-  "game.pile": "Куча мала",
+  "game.pile": "Сластёна",
   "game.snip": "Чик",
   "game.warp": "Варп",
   "game.kingdoms": "Два королевства",

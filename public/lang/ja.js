@@ -16,7 +16,7 @@ export default {
   "game.hop": "ぴょん",
   "game.blocks": "ブロック",
   "game.buttons": "ボタン",
-  "game.pile": "やまもり",
+  "game.pile": "あまとう",
   "game.snip": "チョキ",
   "game.warp": "ワープ",
   "game.kingdoms": "二つの王国",

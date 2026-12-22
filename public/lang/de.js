@@ -16,7 +16,7 @@ export default {
   "game.hop": "Hüpf",
   "game.blocks": "Blöcke",
   "game.buttons": "Knöpfe",
-  "game.pile": "Tierhaufen",
+  "game.pile": "Naschkatze",
   "game.snip": "Schnipp",
   "game.warp": "Warp",
   "game.kingdoms": "Zwei Königreiche",

@@ -16,7 +16,7 @@ export default {
   "game.hop": "Pulo",
   "game.blocks": "Blocos",
   "game.buttons": "Botões",
-  "game.pile": "Montinho",
+  "game.pile": "Docinho",
   "game.snip": "Zás",
   "game.warp": "Warp",
   "game.kingdoms": "Dois Reinos",

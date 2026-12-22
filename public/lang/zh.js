@@ -16,7 +16,7 @@ export default {
   "game.hop": "跳跳",
   "game.blocks": "方块",
   "game.buttons": "纽扣",
-  "game.pile": "堆堆乐",
+  "game.pile": "甜甜堆",
   "game.snip": "咔嚓",
   "game.warp": "跃迁",
   "game.kingdoms": "两个王国",

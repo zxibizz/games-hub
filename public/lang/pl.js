@@ -16,7 +16,7 @@ export default {
   "game.hop": "Hop",
   "game.blocks": "Klocki",
   "game.buttons": "Guziki",
-  "game.pile": "Gromadka",
+  "game.pile": "Łasuch",
   "game.snip": "Ciach",
   "game.warp": "Warp",
   "game.kingdoms": "Dwa Królestwa",

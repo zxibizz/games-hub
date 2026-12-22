@@ -16,7 +16,7 @@ export default {
   "game.hop": "Salta",
   "game.blocks": "Blocchi",
   "game.buttons": "Bottoni",
-  "game.pile": "Mucchio",
+  "game.pile": "Golosone",
   "game.snip": "Zac",
   "game.warp": "Warp",
   "game.kingdoms": "Due Regni",

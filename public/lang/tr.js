@@ -16,7 +16,7 @@ export default {
   "game.hop": "Hop",
   "game.blocks": "Bloklar",
   "game.buttons": "Düğmeler",
-  "game.pile": "Yığın",
+  "game.pile": "Tatlıcı",
   "game.snip": "Kırt",
   "game.warp": "Warp",
   "game.kingdoms": "İki Krallık",
