@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Dwa Królestwa",
   "game.bounce": "Odbijanka",
   "game.sort": "Kolbki",
-  "game.slide": "Klejnoty",
+  "game.slide": "Dwa razy dwa",
   "game.sling": "Proca",
   "game.stack": "Wieża",
   "game.bubbles": "Bańki",

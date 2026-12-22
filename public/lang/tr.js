@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "İki Krallık",
   "game.bounce": "Sektir",
   "game.sort": "Şişeler",
-  "game.slide": "Mücevherler",
+  "game.slide": "İki kere iki",
   "game.sling": "Sapan",
   "game.stack": "Kule",
   "game.bubbles": "Baloncuklar",

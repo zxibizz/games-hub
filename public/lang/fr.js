@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Deux Royaumes",
   "game.bounce": "Rebond",
   "game.sort": "Fioles",
-  "game.slide": "Gemmes",
+  "game.slide": "Deux fois deux",
   "game.sling": "Lance-pierre",
   "game.stack": "Tour",
   "game.bubbles": "Bulles",

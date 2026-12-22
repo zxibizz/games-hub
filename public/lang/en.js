@@ -23,7 +23,7 @@ export default {
   "game.kingdoms": "Two Kingdoms",
   "game.bounce": "Bounce",
   "game.sort": "Flasks",
-  "game.slide": "Gem Slide",
+  "game.slide": "Two by Two",
   "game.sling": "Sling",
   "game.stack": "Tower",
   "game.bubbles": "Bubbles",

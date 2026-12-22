@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "두 왕국",
   "game.bounce": "바운스",
   "game.sort": "색깔 물병",
-  "game.slide": "보석 밀기",
+  "game.slide": "이이는 사",
   "game.sling": "새총",
   "game.stack": "타워",
   "game.bubbles": "버블",

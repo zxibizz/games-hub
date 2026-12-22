@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Twee Koninkrijken",
   "game.bounce": "Stuiter",
   "game.sort": "Flesjes",
-  "game.slide": "Edelstenen",
+  "game.slide": "Twee keer twee",
   "game.sling": "Katapult",
   "game.stack": "Toren",
   "game.bubbles": "Bellen",

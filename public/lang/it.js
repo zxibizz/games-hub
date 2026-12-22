@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Due Regni",
   "game.bounce": "Rimbalzo",
   "game.sort": "Provette",
-  "game.slide": "Gemme",
+  "game.slide": "Due per due",
   "game.sling": "Fionda",
   "game.stack": "Torre",
   "game.bubbles": "Bolle",

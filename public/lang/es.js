@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Dos Reinos",
   "game.bounce": "Rebote",
   "game.sort": "Frascos",
-  "game.slide": "Gemas",
+  "game.slide": "Dos por dos",
   "game.sling": "Tirachinas",
   "game.stack": "Torre",
   "game.bubbles": "Burbujas",

@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Zwei Königreiche",
   "game.bounce": "Abprall",
   "game.sort": "Kölbchen",
-  "game.slide": "Edelsteine",
+  "game.slide": "Zwei mal zwei",
   "game.sling": "Schleuder",
   "game.stack": "Turm",
   "game.bubbles": "Blasen",

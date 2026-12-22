@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "Два королевства",
   "game.bounce": "Отскок",
   "game.sort": "Колбочки",
-  "game.slide": "Самоцветы",
+  "game.slide": "Дважды два",
   "game.sling": "Рогатка",
   "game.stack": "Башенка",
   "game.bubbles": "Пузырьки",

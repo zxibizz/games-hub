@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "二つの王国",
   "game.bounce": "バウンス",
   "game.sort": "いろみずびん",
-  "game.slide": "ジェムスライド",
+  "game.slide": "ににんがし",
   "game.sling": "スリング",
   "game.stack": "タワー",
   "game.bubbles": "バブル",

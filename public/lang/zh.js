@@ -22,7 +22,7 @@ export default {
   "game.kingdoms": "两个王国",
   "game.bounce": "弹弹球",
   "game.sort": "彩水瓶",
-  "game.slide": "宝石滑滑",
+  "game.slide": "二二得四",
   "game.sling": "弹弓",
   "game.stack": "叠高塔",
   "game.bubbles": "泡泡",
